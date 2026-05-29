@@ -1,0 +1,37 @@
+# System files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# IDE and Editor settings
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+
+# Java / Spring Boot build outputs
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.zip
+
+# Angular / Frontend outputs and dependencies
+**/node_modules/
+**/dist/
+**/tmp/
+**/out-tsc/
+**/.angular/
+
+# Logs
+*.log
+**/npm-debug.log
+**/yarn-error.log
+
+# Credentials and sensitive settings
+**/application-local.properties
+**/application-local.yml
